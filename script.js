@@ -16,7 +16,7 @@ const foods = [
     }
 ];
 
-const phoneNumber = "918056651401"; // Replace with your WhatsApp number
+const phoneNumber = "91XXXXXXXXXXX"; // Replace with your WhatsApp number
 
 const container = document.getElementById("food-list");
 
